@@ -44,7 +44,7 @@ export async function generateMetadata(): Promise<Metadata> {
       url: localizedPath,
       images: [
         {
-          url: '/images/hero/exterior-08.jpg',
+          url: '/images/hero/og-winter-01.jpg',
           alt: seo.ogImageAlt,
         },
       ],

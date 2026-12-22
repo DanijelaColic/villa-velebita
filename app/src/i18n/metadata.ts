@@ -10,7 +10,8 @@ import {
 
 const SITE_URL = 'https://villavelebita.hr';
 const SITE_NAME = 'Villa Velebita';
-const HERO_OG_IMAGE_PATH = '/images/hero/exterior-08.jpg';
+/** JPEG 1200×630 iz prve zimske hero fotografije — pouzdan format za OG/oglase. */
+const HERO_OG_IMAGE_PATH = '/images/hero/og-winter-01.jpg';
 
 const OPEN_GRAPH_LOCALES: Record<string, string> = {
   hr: 'hr_HR',

@@ -218,13 +218,13 @@ export function getLandingPageMetadata(
       url: localizedPath,
       title: content.seoTitle,
       description: content.metaDescription,
-      images: ['/images/hero/exterior-08.jpg'],
+      images: ['/images/hero/og-winter-01.jpg'],
     },
     twitter: {
       card: 'summary_large_image',
       title: content.seoTitle,
       description: content.metaDescription,
-      images: ['/images/hero/exterior-08.jpg'],
+      images: ['/images/hero/og-winter-01.jpg'],
     },
   };
 }
