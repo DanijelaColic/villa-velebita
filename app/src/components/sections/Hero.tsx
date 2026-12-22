@@ -1,4 +1,3 @@
-import { AppImage as Image } from '@/components/ui/AppImage';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { ChevronDown, MapPin, Star, Users } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
@@ -7,6 +6,8 @@ import {
   getSiteTextOverrides,
   resolveSiteText,
 } from '@/modules/cms/lib/get-site-texts';
+import { HeroSlider } from '@/components/sections/HeroSlider';
+import { WINTER_HERO_SLIDES } from '@/lib/hero-slides';
 
 type HeroProps = {
   promoText?: string;
@@ -26,18 +27,9 @@ export async function Hero({ promoText }: HeroProps = {}) {
 
   return (
     <section className="relative min-h-screen flex flex-col" aria-label={t('ariaLabel')}>
-      {/* Background image */}
+      {/* Winter hero slider; ljetni exterior-08.jpg ostaje u public/, nije u prikazu. */}
       <div className="absolute inset-0 -z-10">
-        <Image
-          src="/images/hero/exterior-08.jpg"
-          alt={t('imageAlt')}
-          fill
-          priority
-          quality={90}
-          className="object-cover object-center"
-          sizes="100vw"
-          unoptimized
-        />
+        <HeroSlider slides={WINTER_HERO_SLIDES} alt={t('imageAlt')} />
         {/* Gradient overlay – darker at top for navbar, lighter at bottom for text readability */}
         <div className="absolute inset-0 bg-gradient-to-b from-oak/70 via-oak/40 to-oak/75" />
       </div>

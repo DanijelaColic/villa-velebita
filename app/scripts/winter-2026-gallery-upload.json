@@ -1,0 +1,128 @@
+{
+  "created_at": "2026-12-22T16:19:07.092Z",
+  "bucket": "gallery-media",
+  "prefix": "winter-2026",
+  "note": "Rollback: obriši gallery_items po id i Storage objekte iz storage_paths.",
+  "items": [
+    {
+      "id": "e06df37b-3634-4a01-b5a3-c99819b58702",
+      "file": "01-eksterijer-vila-i-snijeg.webp",
+      "category_key": "exterior-entrance",
+      "sort_order": 1,
+      "storage_path": "winter-2026/01-eksterijer-vila-i-snijeg.webp",
+      "storage_paths": [
+        "winter-2026/01-eksterijer-vila-i-snijeg.webp",
+        "winter-2026/01-eksterijer-vila-i-snijeg-thumb.webp",
+        "winter-2026/01-eksterijer-vila-i-snijeg-large.webp"
+      ]
+    },
+    {
+      "id": "1d3ed774-766f-423e-92a7-097c67bab23a",
+      "file": "02-eksterijer-vila-iz-zraka.webp",
+      "category_key": "exterior-entrance",
+      "sort_order": 2,
+      "storage_path": "winter-2026/02-eksterijer-vila-iz-zraka.webp",
+      "storage_paths": [
+        "winter-2026/02-eksterijer-vila-iz-zraka.webp",
+        "winter-2026/02-eksterijer-vila-iz-zraka-thumb.webp",
+        "winter-2026/02-eksterijer-vila-iz-zraka-large.webp"
+      ]
+    },
+    {
+      "id": "386d647e-f38b-463e-a3dd-9842df1d30fc",
+      "file": "03-terasa-zimski-pogled.webp",
+      "category_key": "first-floor",
+      "sort_order": 1,
+      "storage_path": "winter-2026/03-terasa-zimski-pogled.webp",
+      "storage_paths": [
+        "winter-2026/03-terasa-zimski-pogled.webp",
+        "winter-2026/03-terasa-zimski-pogled-thumb.webp",
+        "winter-2026/03-terasa-zimski-pogled-large.webp"
+      ]
+    },
+    {
+      "id": "59a9dd88-59c2-402a-8c54-97731a86ab42",
+      "file": "04-balkon-zimski-pogled.webp",
+      "category_key": "attic",
+      "sort_order": 1,
+      "storage_path": "winter-2026/04-balkon-zimski-pogled.webp",
+      "storage_paths": [
+        "winter-2026/04-balkon-zimski-pogled.webp",
+        "winter-2026/04-balkon-zimski-pogled-thumb.webp",
+        "winter-2026/04-balkon-zimski-pogled-large.webp"
+      ]
+    },
+    {
+      "id": "ca58be39-4bcf-4dbb-982d-7ee6ec913c01",
+      "file": "05-ljuljacka-pod-snijegom.webp",
+      "category_key": "gazebo",
+      "sort_order": 1,
+      "storage_path": "winter-2026/05-ljuljacka-pod-snijegom.webp",
+      "storage_paths": [
+        "winter-2026/05-ljuljacka-pod-snijegom.webp",
+        "winter-2026/05-ljuljacka-pod-snijegom-thumb.webp",
+        "winter-2026/05-ljuljacka-pod-snijegom-large.webp"
+      ]
+    },
+    {
+      "id": "6b061de4-5cae-4fef-9cc3-560a1b10be43",
+      "file": "06-bozicna-terasa-pod-snijegom.webp",
+      "category_key": "gazebo",
+      "sort_order": 2,
+      "storage_path": "winter-2026/06-bozicna-terasa-pod-snijegom.webp",
+      "storage_paths": [
+        "winter-2026/06-bozicna-terasa-pod-snijegom.webp",
+        "winter-2026/06-bozicna-terasa-pod-snijegom-thumb.webp",
+        "winter-2026/06-bozicna-terasa-pod-snijegom-large.webp"
+      ]
+    },
+    {
+      "id": "cef3a117-6ae6-496c-b88e-883a085354ab",
+      "file": "07-zimski-krajolik.webp",
+      "category_key": "nature",
+      "sort_order": 1,
+      "storage_path": "winter-2026/07-zimski-krajolik.webp",
+      "storage_paths": [
+        "winter-2026/07-zimski-krajolik.webp",
+        "winter-2026/07-zimski-krajolik-thumb.webp",
+        "winter-2026/07-zimski-krajolik-large.webp"
+      ]
+    },
+    {
+      "id": "9769ed3e-bc0b-415c-aa1d-f3347c876830",
+      "file": "08-okolica-majerovo-vrilo.webp",
+      "category_key": "nature",
+      "sort_order": 2,
+      "storage_path": "winter-2026/08-okolica-majerovo-vrilo.webp",
+      "storage_paths": [
+        "winter-2026/08-okolica-majerovo-vrilo.webp",
+        "winter-2026/08-okolica-majerovo-vrilo-thumb.webp",
+        "winter-2026/08-okolica-majerovo-vrilo-large.webp"
+      ]
+    },
+    {
+      "id": "9fb17af7-e71e-403b-a620-0a4dd2848f1c",
+      "file": "09-okolica-zimski-slap.webp",
+      "category_key": "nature",
+      "sort_order": 3,
+      "storage_path": "winter-2026/09-okolica-zimski-slap.webp",
+      "storage_paths": [
+        "winter-2026/09-okolica-zimski-slap.webp",
+        "winter-2026/09-okolica-zimski-slap-thumb.webp",
+        "winter-2026/09-okolica-zimski-slap-large.webp"
+      ]
+    },
+    {
+      "id": "62e4f906-d2ef-4af8-b958-b292f106a1e8",
+      "file": "10-okolica-konji-na-snijegu.webp",
+      "category_key": "nature",
+      "sort_order": 4,
+      "storage_path": "winter-2026/10-okolica-konji-na-snijegu.webp",
+      "storage_paths": [
+        "winter-2026/10-okolica-konji-na-snijegu.webp",
+        "winter-2026/10-okolica-konji-na-snijegu-thumb.webp",
+        "winter-2026/10-okolica-konji-na-snijegu-large.webp"
+      ]
+    }
+  ]
+}
